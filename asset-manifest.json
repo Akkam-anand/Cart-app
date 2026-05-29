@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Cart-app/static/css/main.1902b88f.css",
+    "main.js": "/Cart-app/static/js/main.5a36f1b1.js",
+    "index.html": "/Cart-app/index.html",
+    "main.1902b88f.css.map": "/Cart-app/static/css/main.1902b88f.css.map",
+    "main.5a36f1b1.js.map": "/Cart-app/static/js/main.5a36f1b1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1902b88f.css",
+    "static/js/main.5a36f1b1.js"
+  ]
+}
